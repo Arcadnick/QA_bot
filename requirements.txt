@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+sentence-transformers
+faiss-cpu
+gigachat
+python-dotenv
+gradio
